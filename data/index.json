@@ -1930,10 +1930,10 @@
       "folder": "20261025-1426053594",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/neunkirchen/mehrfamilienhaus-mit-grossem-potenzial-in-ruhiger-lage-von-gruenbach-am-schneeberg-1426053594/",
       "price_per_m2": 384.62,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:04:08Z",
-      "status_changed_utc": "2026-10-25T15:04:08Z"
+      "status_changed_utc": "2026-12-04T18:50:35Z"
     },
     "1731871219": {
       "folder": "20261025-1731871219",
@@ -4229,6 +4229,24 @@
       "checked": false,
       "found_utc": "2026-12-03T17:59:00Z",
       "status_changed_utc": "2026-12-03T17:59:00Z"
+    },
+    "1837505661": {
+      "folder": "20261204-1837505661",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/voecklabruck/holzhaus-1837505661/",
+      "price_per_m2": 138.46,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-04T18:50:31Z",
+      "status_changed_utc": "2026-12-04T18:50:31Z"
+    },
+    "1686920070": {
+      "folder": "20261204-1686920070",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/hollabrunn/3710-ziersdorf-naehe-leistbares-familienhaus-in-ruhelage-1686920070/",
+      "price_per_m2": 897.96,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-04T18:50:34Z",
+      "status_changed_utc": "2026-12-04T18:50:34Z"
     }
   }
 }
