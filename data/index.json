@@ -1138,10 +1138,10 @@
       "folder": "20261025-1509286378",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/weiz/viel-platz-viel-gruen-viel-potenzial-renovierungsbeduerftiges-einfamilienhaus-mit-schoenem-grundstueck-in-8654-fischbach-1509286378/",
       "price_per_m2": 642.86,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:00:54Z",
-      "status_changed_utc": "2026-10-25T15:00:54Z"
+      "status_changed_utc": "2026-12-05T19:09:55Z"
     },
     "1139926885": {
       "folder": "20261025-1139926885",
@@ -4247,6 +4247,33 @@
       "checked": false,
       "found_utc": "2026-12-04T18:50:34Z",
       "status_changed_utc": "2026-12-04T18:50:34Z"
+    },
+    "1328518168": {
+      "folder": "20261205-1328518168",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/deutschlandsberg/kleines-haus-mit-grundstueck-in-eibiswald-790m-grundstueck-1328518168/",
+      "price_per_m2": 1286.09,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-05T19:09:49Z",
+      "status_changed_utc": "2026-12-05T19:09:49Z"
+    },
+    "1013292204": {
+      "folder": "20261205-1013292204",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/wels-land/ausstellungshaus-neu-sofort-verfuegbar-sheraton-exklusive-1013292204/",
+      "price_per_m2": 1872.5,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-05T19:09:51Z",
+      "status_changed_utc": "2026-12-05T19:09:51Z"
+    },
+    "2018927919": {
+      "folder": "20261205-2018927919",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/waidhofen-an-der-thaya/stadthaus-einfamilienhaus-in-raabs-an-der-thaya-ideal-fuer-paare-hotel-gewerbe-provisionsfrei-2018927919/",
+      "price_per_m2": 550.56,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-05T19:09:54Z",
+      "status_changed_utc": "2026-12-05T19:09:54Z"
     }
   }
 }
