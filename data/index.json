@@ -2929,10 +2929,10 @@
       "folder": "20261104-1639749899",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/lilienfeld/50qm-rustikales-gemuetliches-gedaemmtes-laerchenvollholzhaus-sucht-neue-eigentuemer-auf-183-qm-pachtgrund-1639749899/",
       "price_per_m2": 1990.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-04T16:58:35Z",
-      "status_changed_utc": "2026-11-04T16:58:35Z"
+      "status_changed_utc": "2026-12-05T10:22:49Z"
     },
     "2032453203": {
       "folder": "20261104-2032453203",
@@ -3613,10 +3613,10 @@
       "folder": "20261118-1047957046",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/2-kleine-benachbarte-haeuser-je-89-000-gartenidylle-1047957046/",
       "price_per_m2": 741.67,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-18T12:48:26Z",
-      "status_changed_utc": "2026-11-18T12:48:26Z"
+      "status_changed_utc": "2026-12-05T10:22:49Z"
     },
     "928851281": {
       "folder": "20261118-928851281",
