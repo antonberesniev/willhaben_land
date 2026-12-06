@@ -4274,6 +4274,24 @@
       "checked": false,
       "found_utc": "2026-12-05T19:09:54Z",
       "status_changed_utc": "2026-12-05T19:09:54Z"
+    },
+    "1828275118": {
+      "folder": "20261206-1828275118",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/haus-in-nebersdorf-bei-oberpullendorf-zu-verkaufen-1828275118/",
+      "price_per_m2": 704.17,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-06T10:03:42Z",
+      "status_changed_utc": "2026-12-06T10:03:42Z"
+    },
+    "1168072398": {
+      "folder": "20261206-1168072398",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/2-kleine-benachbarte-haeuser-je-89-000-gartenidylle-1168072398/",
+      "price_per_m2": 741.67,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-06T10:04:22Z",
+      "status_changed_utc": "2026-12-06T10:04:22Z"
     }
   }
 }
