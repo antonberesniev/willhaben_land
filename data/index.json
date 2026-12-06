@@ -4292,6 +4292,24 @@
       "checked": false,
       "found_utc": "2026-12-06T10:04:22Z",
       "status_changed_utc": "2026-12-06T10:04:22Z"
+    },
+    "1783563223": {
+      "folder": "20261206-1783563223",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/perg/einfamilienhaus-in-mauthausen-1783563223/",
+      "price_per_m2": 0.01,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-06T19:06:42Z",
+      "status_changed_utc": "2026-12-06T19:06:42Z"
+    },
+    "1373352235": {
+      "folder": "20261206-1373352235",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/kaernten/villach/dein-tiny-house-zum-wohnen-oder-investieren-oesterreichweite-und-eu-lieferungen-1373352235/",
+      "price_per_m2": 39.21,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-06T19:06:44Z",
+      "status_changed_utc": "2026-12-06T19:06:44Z"
     }
   }
 }
