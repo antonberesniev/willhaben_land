@@ -220,10 +220,10 @@
       "folder": "20261025-1542813552",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/horn/mitten-am-ortsplatz-von-pernegg-10km-bei-horn-mehrfamilienhaus-sanierungsbeduerftig-mit-garten-zu-verkaufen-1542813552/",
       "price_per_m2": 399.5,
-      "status": "removed",
+      "status": "active",
       "checked": false,
       "found_utc": "2026-10-25T14:56:50Z",
-      "status_changed_utc": "2026-12-02T15:31:52Z"
+      "status_changed_utc": "2026-12-07T11:10:44Z"
     },
     "1154108225": {
       "folder": "20261025-1154108225",
@@ -3649,10 +3649,10 @@
       "folder": "20261119-1176749016",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/-haus-in-zentraler-lage-von-oberpullendorf-1176749016/",
       "price_per_m2": 1348.48,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-19T11:29:25Z",
-      "status_changed_utc": "2026-11-19T11:29:25Z"
+      "status_changed_utc": "2026-12-07T11:10:44Z"
     },
     "1322193956": {
       "folder": "20261119-1322193956",
@@ -3928,10 +3928,10 @@
       "folder": "20261126-1909654183",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/schaerding/geraeumige-garage-im-zentrum-1909654183/",
       "price_per_m2": 520.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-26T11:10:13Z",
-      "status_changed_utc": "2026-11-26T11:10:13Z"
+      "status_changed_utc": "2026-12-07T11:10:44Z"
     },
     "873355018": {
       "folder": "20261126-873355018",
@@ -4319,6 +4319,24 @@
       "checked": false,
       "found_utc": "2026-12-07T01:47:13Z",
       "status_changed_utc": "2026-12-07T01:47:13Z"
+    },
+    "974995072": {
+      "folder": "20261207-974995072",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/tiny-haus-mikrohaus-weihnachtsaktion-musterhaus-974995072/",
+      "price_per_m2": 1326.67,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-07T11:10:41Z",
+      "status_changed_utc": "2026-12-07T11:10:41Z"
+    },
+    "2038065006": {
+      "folder": "20261207-2038065006",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/lilienfeld/mit-ein-wenig-geschick-zum-neuen-zuhause-2038065006/",
+      "price_per_m2": 1557.38,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-07T11:10:43Z",
+      "status_changed_utc": "2026-12-07T11:10:43Z"
     }
   }
 }
