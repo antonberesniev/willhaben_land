@@ -4337,6 +4337,33 @@
       "checked": false,
       "found_utc": "2026-12-07T11:10:43Z",
       "status_changed_utc": "2026-12-07T11:10:43Z"
+    },
+    "1618034165": {
+      "folder": "20261208-1618034165",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/zweifamilienhaus-mit-ausnehmerwohnung-auf-1-331-m-grund-1618034165/",
+      "price_per_m2": 272.41,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-08T01:34:53Z",
+      "status_changed_utc": "2026-12-08T01:34:53Z"
+    },
+    "813491416": {
+      "folder": "20261208-813491416",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gmuend/kleinod-in-absoluter-alleinlage-ein-paradies-fuer-naturliebhaber-tierhaltung-813491416/",
+      "price_per_m2": 0.01,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-08T01:35:35Z",
+      "status_changed_utc": "2026-12-08T01:35:35Z"
+    },
+    "1476202535": {
+      "folder": "20261208-1476202535",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/neunkirchen/sanierungsbeduerftiges-kleines-haus-in-guter-lage-1476202535/",
+      "price_per_m2": 1414.29,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-08T01:35:50Z",
+      "status_changed_utc": "2026-12-08T01:35:50Z"
     }
   }
 }
