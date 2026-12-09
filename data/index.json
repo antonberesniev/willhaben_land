@@ -3019,10 +3019,10 @@
       "folder": "20261106-1194914399",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/guessing/ruhig-gelegenes-einfamilienhaus-mit-grossem-grundstueck-und-gruenblick-1194914399/",
       "price_per_m2": 809.28,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-06T07:46:48Z",
-      "status_changed_utc": "2026-11-06T07:46:48Z"
+      "status_changed_utc": "2026-12-09T00:00:01Z"
     },
     "1919456500": {
       "folder": "20261106-1919456500",
@@ -3730,10 +3730,10 @@
       "folder": "20261120-1549503403",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/kaernten/villach-land/ein-stueck-kaernten-zum-verlieben-1549503403/",
       "price_per_m2": 0.01,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-20T17:09:02Z",
-      "status_changed_utc": "2026-11-25T22:10:10Z"
+      "status_changed_utc": "2026-12-09T00:00:01Z"
     },
     "1734087395": {
       "folder": "20261121-1734087395",
@@ -4108,10 +4108,10 @@
       "folder": "20261130-1309401507",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/bruck-muerzzuschlag/haus-am-fusse-des-niederalpl-10-zimmer-nebengebaeude-1-272-m-grund-1309401507/",
       "price_per_m2": 400.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-30T19:09:29Z",
-      "status_changed_utc": "2026-11-30T19:09:29Z"
+      "status_changed_utc": "2026-12-09T00:00:01Z"
     },
     "1994794003": {
       "folder": "20261201-1994794003",
@@ -4387,10 +4387,19 @@
       "folder": "20261208-1700387792",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/einfamilienhaus-bungalow-in-2304-orth-an-der-donau-1700387792/",
       "price_per_m2": 0.01,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-12-08T12:57:47Z",
-      "status_changed_utc": "2026-12-08T12:57:47Z"
+      "status_changed_utc": "2026-12-09T00:00:01Z"
+    },
+    "1045906851": {
+      "folder": "20261208-1045906851",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/hollabrunn/ehemaliges-kleines-bauernhaus-mit-innenhof-1045906851/",
+      "price_per_m2": 172.57,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-09T00:00:00Z",
+      "status_changed_utc": "2026-12-09T00:00:00Z"
     }
   }
 }
