@@ -535,10 +535,10 @@
       "folder": "20261025-857968474",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/waidhofen-an-der-thaya/kleines-stadthaus-mit-grossen-nebengebaeuden-und-obstgarten-857968474/",
       "price_per_m2": 1237.5,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T14:58:21Z",
-      "status_changed_utc": "2026-10-25T14:58:21Z"
+      "status_changed_utc": "2026-12-09T11:03:51Z"
     },
     "1598308127": {
       "folder": "20261025-1598308127",
@@ -3109,10 +3109,10 @@
       "folder": "20261108-1894552424",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/bungalow-mit-keller-und-grossen-garten-gaenserndorf-sued-1894552424/",
       "price_per_m2": 0.01,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-08T12:58:29Z",
-      "status_changed_utc": "2026-11-20T02:07:06Z"
+      "status_changed_utc": "2026-12-09T11:03:51Z"
     },
     "1346661269": {
       "folder": "20261108-1346661269",
@@ -3127,10 +3127,10 @@
       "folder": "20261108-2069023233",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/102m2-bgld-wochendhaus-mit-rechteckigem-2-160-m2-baugrund-mit-nebengebaeuden-2069023233/",
       "price_per_m2": 955.88,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-08T12:58:45Z",
-      "status_changed_utc": "2026-11-08T12:58:45Z"
+      "status_changed_utc": "2026-12-09T11:03:51Z"
     },
     "1203890319": {
       "folder": "20261108-1203890319",
@@ -3145,10 +3145,10 @@
       "folder": "20261108-1055994021",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/krems-land/presshaus-in-langenlois-mit-wohnadresse-perfekt-fuer-heimwerker-sanierungsprofis-provisionsfrei-1055994021/",
       "price_per_m2": 1055.56,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-08T22:43:00Z",
-      "status_changed_utc": "2026-11-08T22:43:00Z"
+      "status_changed_utc": "2026-12-09T11:03:51Z"
     },
     "1796388737": {
       "folder": "20261109-1796388737",
@@ -4400,6 +4400,24 @@
       "checked": false,
       "found_utc": "2026-12-09T00:00:00Z",
       "status_changed_utc": "2026-12-09T00:00:00Z"
+    },
+    "1767291800": {
+      "folder": "20261209-1767291800",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/neusiedl-am-see/ferienhaus-am-zicksee-ihr-rueckzugsort-im-schoenen-burgenland-1767291800/",
+      "price_per_m2": 2300.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-09T11:03:43Z",
+      "status_changed_utc": "2026-12-09T11:03:43Z"
+    },
+    "1668736659": {
+      "folder": "20261209-1668736659",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/deutschlandsberg/-sie-planen-ein-eigenheim-wir-haben-das-passende-baugrundstueck-zu-einem-toppreis-1668736659/",
+      "price_per_m2": 48.64,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-09T11:03:50Z",
+      "status_changed_utc": "2026-12-09T11:03:50Z"
     }
   }
 }
