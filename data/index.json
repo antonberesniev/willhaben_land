@@ -1948,10 +1948,10 @@
       "folder": "20261025-1736619300",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/hollabrunn/einfamilienhaus-mit-innenhof-und-stadeln-in-obernalb-bei-retz-1736619300/",
       "price_per_m2": 1010.64,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:04:13Z",
-      "status_changed_utc": "2026-10-25T15:04:13Z"
+      "status_changed_utc": "2026-12-10T02:39:40Z"
     },
     "846481196": {
       "folder": "20261025-846481196",
@@ -2992,10 +2992,10 @@
       "folder": "20261105-1926335496",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/neunkirchen/viel-platz-fuer-neue-ideen-einfamilienhaus-auf-1-334-m-in-st-corona-am-wechsel-1926335496/",
       "price_per_m2": 669.01,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-05T12:00:50Z",
-      "status_changed_utc": "2026-11-05T12:00:50Z"
+      "status_changed_utc": "2026-12-10T02:39:40Z"
     },
     "1659183425": {
       "folder": "20261105-1659183425",
@@ -4342,10 +4342,10 @@
       "folder": "20261208-1618034165",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/zweifamilienhaus-mit-ausnehmerwohnung-auf-1-331-m-grund-1618034165/",
       "price_per_m2": 272.41,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-12-08T01:34:53Z",
-      "status_changed_utc": "2026-12-08T01:34:53Z"
+      "status_changed_utc": "2026-12-10T02:39:40Z"
     },
     "813491416": {
       "folder": "20261208-813491416",
@@ -4418,6 +4418,60 @@
       "checked": false,
       "found_utc": "2026-12-09T11:03:50Z",
       "status_changed_utc": "2026-12-09T11:03:50Z"
+    },
+    "2069837956": {
+      "folder": "20261210-2069837956",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/horn/-unser-zuhause-fuer-die-schoensten-auszeiten-2069837956/",
+      "price_per_m2": 1010.2,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:13Z",
+      "status_changed_utc": "2026-12-10T02:39:13Z"
+    },
+    "1333307373": {
+      "folder": "20261210-1333307373",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/horn/das-haus-mit-werkstatt-weinkeller-und-kleinem-garten-nahe-horn-1333307373/",
+      "price_per_m2": 1159.42,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:24Z",
+      "status_changed_utc": "2026-12-10T02:39:24Z"
+    },
+    "1374923353": {
+      "folder": "20261210-1374923353",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/gartenparadies-mit-traumhaftem-panoramablick-einfamilienhaus-mit-vielseitigen-nebengebaeuden-in-stoob-naehe-oberpullendorf-1374923353/",
+      "price_per_m2": 1980.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:27Z",
+      "status_changed_utc": "2026-12-10T02:39:27Z"
+    },
+    "1729578956": {
+      "folder": "20261210-1729578956",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/krems-land/presshaus-in-langenlois-mit-wohnadresse-perfekt-fuer-heimwerker-sanierungsprofis-provisionsfrei-1729578956/",
+      "price_per_m2": 1055.56,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:30Z",
+      "status_changed_utc": "2026-12-10T02:39:30Z"
+    },
+    "1244395904": {
+      "folder": "20261210-1244395904",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/privat-verkauf-bezauberndes-haus-am-donau-oder-kanal-1244395904/",
+      "price_per_m2": 1837.21,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:32Z",
+      "status_changed_utc": "2026-12-10T02:39:32Z"
+    },
+    "1782283764": {
+      "folder": "20261210-1782283764",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/melk/neuer-preis-viel-platz-viel-potential-1782283764/",
+      "price_per_m2": 1000.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-10T02:39:39Z",
+      "status_changed_utc": "2026-12-10T02:39:39Z"
     }
   }
 }
