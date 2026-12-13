@@ -3307,10 +3307,10 @@
       "folder": "20261112-1461157125",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/eisenstadt-umgebung/haus-am-neufeldersee-1461157125/",
       "price_per_m2": 1024.1,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-12T08:03:49Z",
-      "status_changed_utc": "2026-11-12T08:03:49Z"
+      "status_changed_utc": "2026-12-13T07:24:46Z"
     },
     "1973390689": {
       "folder": "20261112-1973390689",
@@ -3343,10 +3343,10 @@
       "folder": "20261112-1722323564",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/kleingarten-schwarze-au-klosterneuburg-1722323564/",
       "price_per_m2": 4173.91,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-12T17:27:28Z",
-      "status_changed_utc": "2026-11-12T17:27:28Z"
+      "status_changed_utc": "2026-12-13T07:24:46Z"
     },
     "1183081166": {
       "folder": "20261112-1183081166",
@@ -3361,10 +3361,10 @@
       "folder": "20261112-1451624020",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/rohbau-plus-altbestand-mit-grossem-potential-1451624020/",
       "price_per_m2": 256.58,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-12T17:27:34Z",
-      "status_changed_utc": "2026-11-12T17:27:34Z"
+      "status_changed_utc": "2026-12-13T07:24:46Z"
     },
     "1018189649": {
       "folder": "20261113-1018189649",
@@ -4571,6 +4571,15 @@
       "checked": false,
       "found_utc": "2026-12-12T02:24:06Z",
       "status_changed_utc": "2026-12-12T02:24:06Z"
+    },
+    "941420598": {
+      "folder": "20261213-941420598",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/braunau-am-inn/kleines-geschaeftshaus-mit-guter-sichtbarkeit-in-riedersbach-941420598/",
+      "price_per_m2": 1527.78,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-13T07:24:45Z",
+      "status_changed_utc": "2026-12-13T07:24:45Z"
     }
   }
 }
