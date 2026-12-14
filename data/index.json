@@ -3388,10 +3388,10 @@
       "folder": "20261113-1938057912",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/bruck-an-der-leitha/haus-am-see-1938057912/",
       "price_per_m2": 1382.98,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-13T21:17:53Z",
-      "status_changed_utc": "2026-11-13T21:17:53Z"
+      "status_changed_utc": "2026-12-14T13:10:47Z"
     },
     "1252204761": {
       "folder": "20261113-1252204761",
@@ -3433,10 +3433,10 @@
       "folder": "20261114-1324121914",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/bruck-muerzzuschlag/ziegelmassives-einfamilienhaus-mit-976-m-grundstueck-2-garagen-ausbaupotenzial-1324121914/",
       "price_per_m2": 0.01,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-14T16:28:12Z",
-      "status_changed_utc": "2026-11-14T16:28:12Z"
+      "status_changed_utc": "2026-12-14T13:10:47Z"
     },
     "1894034681": {
       "folder": "20261114-1894034681",
@@ -4589,6 +4589,42 @@
       "checked": false,
       "found_utc": "2026-12-13T23:36:12Z",
       "status_changed_utc": "2026-12-13T23:36:12Z"
+    },
+    "825570195": {
+      "folder": "20261214-825570195",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/linz/ein-gartentraum-am-gruendberg-liebevoll-gepflegte-gartenhuette-auf-269-m-pachtparzelle-825570195/",
+      "price_per_m2": 4450.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-14T13:09:52Z",
+      "status_changed_utc": "2026-12-14T13:09:52Z"
+    },
+    "1060999020": {
+      "folder": "20261214-1060999020",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/rohbau-plus-altbestand-mit-grossem-potential-1060999020/",
+      "price_per_m2": 236.58,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-14T13:10:11Z",
+      "status_changed_utc": "2026-12-14T13:10:11Z"
+    },
+    "2058653276": {
+      "folder": "20261214-2058653276",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/streckhof-mit-scheune-sanierungsbeduerftig-2058653276/",
+      "price_per_m2": 890.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-14T13:10:32Z",
+      "status_changed_utc": "2026-12-14T13:10:32Z"
+    },
+    "1023237365": {
+      "folder": "20261214-1023237365",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gmuend/renovierungsbeduerftiges-einfamlienhaus-1023237365/",
+      "price_per_m2": 681.82,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-14T13:10:46Z",
+      "status_changed_utc": "2026-12-14T13:10:46Z"
     }
   }
 }
