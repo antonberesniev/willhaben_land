@@ -4706,6 +4706,51 @@
       "checked": false,
       "found_utc": "2026-12-16T05:43:43Z",
       "status_changed_utc": "2026-12-16T05:43:43Z"
+    },
+    "1613376507": {
+      "folder": "20261216-1613376507",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/voitsberg/kaufpreis-auf-anfrage-maximale-effizienz-trifft-top-lage-neuwertiges-efh-mit-erdwaerme-photovoltaik-1613376507/",
+      "price_per_m2": 0.01,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-16T16:52:54Z",
+      "status_changed_utc": "2026-12-16T16:52:54Z"
+    },
+    "1443394321": {
+      "folder": "20261216-1443394321",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/preishit-sanierungsobjekt-mit-tischlerwerkstatt-1443394321/",
+      "price_per_m2": 648.81,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-16T16:53:06Z",
+      "status_changed_utc": "2026-12-16T16:53:06Z"
+    },
+    "1900091431": {
+      "folder": "20261216-1900091431",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/kleines-sanierungsbeduerftiges-haus-1900091431/",
+      "price_per_m2": 636.36,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-16T16:53:08Z",
+      "status_changed_utc": "2026-12-16T16:53:08Z"
+    },
+    "886902799": {
+      "folder": "20261216-886902799",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/waidhofen-an-der-thaya/gepflegtes-landhaus-mit-carport-nebengebaeude-garten-und-uneinsehbarem-innenhof-886902799/",
+      "price_per_m2": 1097.8,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-16T16:53:20Z",
+      "status_changed_utc": "2026-12-16T16:53:20Z"
+    },
+    "963329446": {
+      "folder": "20261216-963329446",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/neunkirchen/kompaktes-kleinhaus-wohnung-mit-nebengebaeude-garten-in-2632-st-valentin-landschach-963329446/",
+      "price_per_m2": 2152.17,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-16T16:53:21Z",
+      "status_changed_utc": "2026-12-16T16:53:21Z"
     }
   }
 }
