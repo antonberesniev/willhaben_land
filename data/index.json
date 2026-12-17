@@ -364,10 +364,10 @@
       "folder": "20261025-1937939766",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/eisenberg-uriger-holzkeller-mit-weingarten-1937939766/",
       "price_per_m2": 3950.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T14:57:30Z",
-      "status_changed_utc": "2026-10-25T14:57:30Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "2102862990": {
       "folder": "20261025-2102862990",
@@ -1048,10 +1048,10 @@
       "folder": "20261025-1566147610",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/kleines-haus-in-patzmannsdorf-1566147610/",
       "price_per_m2": 1047.06,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:00:30Z",
-      "status_changed_utc": "2026-10-25T15:00:30Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "1035135127": {
       "folder": "20261025-1035135127",
@@ -1498,10 +1498,10 @@
       "folder": "20261025-850106229",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/schoenes-grundstueck-nahe-der-burg-850106229/",
       "price_per_m2": 135.99,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:02:24Z",
-      "status_changed_utc": "2026-10-25T15:02:24Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "2018426381": {
       "folder": "20261025-2018426381",
@@ -2047,10 +2047,10 @@
       "folder": "20261025-1709819435",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/eisenberg-kellerstoeckel-mit-weingarten-1709819435/",
       "price_per_m2": 3329.17,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:04:45Z",
-      "status_changed_utc": "2026-10-25T15:04:45Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "1719060060": {
       "folder": "20261025-1719060060",
@@ -3496,10 +3496,10 @@
       "folder": "20261116-1614036358",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/lilienfeld/winterfestes-mobilehome-erstbezug-1614036358/",
       "price_per_m2": 2062.5,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-16T20:07:06Z",
-      "status_changed_utc": "2026-11-16T20:07:06Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "1712802587": {
       "folder": "20261116-1712802587",
@@ -3919,10 +3919,10 @@
       "folder": "20261126-864677800",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/murau/-reserviert-wohnhaus-mitten-im-wanderdorf-muehlen-am-zirbitzkogel-864677800/",
       "price_per_m2": 408.65,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-26T08:14:38Z",
-      "status_changed_utc": "2026-11-26T08:14:38Z"
+      "status_changed_utc": "2026-12-17T12:39:11Z"
     },
     "1909654183": {
       "folder": "20261126-1909654183",
@@ -4760,6 +4760,15 @@
       "checked": false,
       "found_utc": "2026-12-16T23:22:53Z",
       "status_changed_utc": "2026-12-16T23:22:53Z"
+    },
+    "795366609": {
+      "folder": "20261217-795366609",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/landhaus-in-rechnitz-zu-verkaufen-795366609/",
+      "price_per_m2": 1260.87,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-17T12:39:10Z",
+      "status_changed_utc": "2026-12-17T12:39:10Z"
     }
   }
 }
