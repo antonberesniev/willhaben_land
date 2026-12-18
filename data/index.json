@@ -472,10 +472,10 @@
       "folder": "20261025-1254673051",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/neunkirchen/sanierungsbeduerftiges-einfamilienhaus-in-schaueregg-bei-moenichkirchen-1254673051/",
       "price_per_m2": 825.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T14:58:03Z",
-      "status_changed_utc": "2026-10-25T14:58:03Z"
+      "status_changed_utc": "2026-12-18T15:40:27Z"
     },
     "1306950128": {
       "folder": "20261025-1306950128",
@@ -1345,10 +1345,10 @@
       "folder": "20261025-1374078615",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/ihr-pachtgrundstueck-im-kgv-schwarze-au-baubewilligung-fuer-ein-kgh-ist-vorhanden-1374078615/",
       "price_per_m2": 179.59,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:01:43Z",
-      "status_changed_utc": "2026-10-25T15:01:43Z"
+      "status_changed_utc": "2026-12-18T15:40:27Z"
     },
     "1653956420": {
       "folder": "20261025-1653956420",
@@ -4778,6 +4778,33 @@
       "checked": false,
       "found_utc": "2026-12-18T08:02:48Z",
       "status_changed_utc": "2026-12-18T08:02:48Z"
+    },
+    "2003472787": {
+      "folder": "20261218-2003472787",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/voecklabruck/ankommen-und-aufatmen-haus-in-absoluter-ruhelage-ottnang-am-hausruck-erdwaerme-neues-bad-2003472787/",
+      "price_per_m2": 0.01,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-18T15:40:14Z",
+      "status_changed_utc": "2026-12-18T15:40:14Z"
+    },
+    "1770543814": {
+      "folder": "20261218-1770543814",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/linz-land/seltene-gelegenheit-in-begehrter-lage-2-313-m-grundstueck-nahe-dem-kuernbergwald-1770543814/",
+      "price_per_m2": 0.01,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-18T15:40:16Z",
+      "status_changed_utc": "2026-12-18T15:40:16Z"
+    },
+    "1564931911": {
+      "folder": "20261218-1564931911",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/tulln/pachtgrundstueck-mit-altbestand-im-kgv-schwarze-au-baubewilligung-fuer-ein-kgh-ist-vorhanden-1564931911/",
+      "price_per_m2": 179.59,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-18T15:40:26Z",
+      "status_changed_utc": "2026-12-18T15:40:26Z"
     }
   }
 }
