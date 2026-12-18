@@ -3559,10 +3559,10 @@
       "folder": "20261117-838143839",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/linz/idyllischer-kleingarten-am-weikerlsee-linz-top-blockhaus-mit-vollkeller-klima-vollausstattung-838143839/",
       "price_per_m2": 3196.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-17T12:54:02Z",
-      "status_changed_utc": "2026-11-17T12:54:02Z"
+      "status_changed_utc": "2026-12-18T08:02:49Z"
     },
     "2146354030": {
       "folder": "20261117-2146354030",
@@ -3577,10 +3577,10 @@
       "folder": "20261117-886303721",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/kaernten/wolfsberg/privates-investment-in-wolfsberg-wohnanlage-mit-6-haeusern-24-wohnungen-zukunftsperspektive-886303721/",
       "price_per_m2": 0.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-17T21:35:17Z",
-      "status_changed_utc": "2026-11-17T21:35:17Z"
+      "status_changed_utc": "2026-12-18T08:02:49Z"
     },
     "1951569946": {
       "folder": "20261117-1951569946",
@@ -3829,10 +3829,10 @@
       "folder": "20261124-1222845277",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/kaernten/sankt-veit-an-der-glan/althofen-naehe-bastlerhaus-fuer-handwerker-1222845277/",
       "price_per_m2": 500.0,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-24T07:12:12Z",
-      "status_changed_utc": "2026-11-24T07:12:12Z"
+      "status_changed_utc": "2026-12-18T08:02:49Z"
     },
     "906549466": {
       "folder": "20261124-906549466",
@@ -4769,6 +4769,15 @@
       "checked": false,
       "found_utc": "2026-12-17T12:39:10Z",
       "status_changed_utc": "2026-12-17T12:39:10Z"
+    },
+    "1910297268": {
+      "folder": "20261218-1910297268",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/oberoesterreich/perg/camp-currie-hofprojekt-mit-beteiligungs-moeglichkeiten-im-muehlviertel-1910297268/",
+      "price_per_m2": 862.07,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-18T08:02:48Z",
+      "status_changed_utc": "2026-12-18T08:02:48Z"
     }
   }
 }
