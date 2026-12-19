@@ -4720,10 +4720,10 @@
       "folder": "20261216-1443394321",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/preishit-sanierungsobjekt-mit-tischlerwerkstatt-1443394321/",
       "price_per_m2": 648.81,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-12-16T16:53:06Z",
-      "status_changed_utc": "2026-12-16T16:53:06Z"
+      "status_changed_utc": "2026-12-19T16:44:01Z"
     },
     "1900091431": {
       "folder": "20261216-1900091431",
@@ -4832,6 +4832,15 @@
       "checked": false,
       "found_utc": "2026-12-19T11:53:11Z",
       "status_changed_utc": "2026-12-19T11:53:11Z"
+    },
+    "2074784520": {
+      "folder": "20261219-2074784520",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberpullendorf/ruhig-gelegenes-einfamilienhaus-zu-verkaufen-2074784520/",
+      "price_per_m2": 709.52,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-19T16:44:00Z",
+      "status_changed_utc": "2026-12-19T16:44:00Z"
     }
   }
 }
