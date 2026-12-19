@@ -4814,6 +4814,24 @@
       "checked": false,
       "found_utc": "2026-12-18T20:24:57Z",
       "status_changed_utc": "2026-12-18T20:24:57Z"
+    },
+    "1517223397": {
+      "folder": "20261219-1517223397",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/lilienfeld/winterfestes-mobilehome-erstbezug-1517223397/",
+      "price_per_m2": 1980.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-19T11:53:01Z",
+      "status_changed_utc": "2026-12-19T11:53:01Z"
+    },
+    "1469108057": {
+      "folder": "20261219-1469108057",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/mistelbach/doppelhaushaelfte-in-gaubitsch-haus-garten-werkstatt-1469108057/",
+      "price_per_m2": 690.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-19T11:53:11Z",
+      "status_changed_utc": "2026-12-19T11:53:11Z"
     }
   }
 }
