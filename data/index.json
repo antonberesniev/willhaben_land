@@ -4877,6 +4877,24 @@
       "checked": false,
       "found_utc": "2026-12-21T16:11:00Z",
       "status_changed_utc": "2026-12-21T19:09:12Z"
+    },
+    "1564485994": {
+      "folder": "20261222-1564485994",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/leoben/doppelhaushaelfte-mit-4-wohneinheiten-184-m-wohnflaeche-in-eisenerz-1564485994/",
+      "price_per_m2": 513.59,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-22T16:10:55Z",
+      "status_changed_utc": "2026-12-22T16:10:55Z"
+    },
+    "2116495742": {
+      "folder": "20261222-2116495742",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/leoben/4-wohneinheiten-und-garten-zum-schnaeppchenpreis-2116495742/",
+      "price_per_m2": 513.59,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-22T16:11:09Z",
+      "status_changed_utc": "2026-12-22T16:11:09Z"
     }
   }
 }
