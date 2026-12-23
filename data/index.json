@@ -4913,6 +4913,24 @@
       "checked": false,
       "found_utc": "2026-12-23T09:11:01Z",
       "status_changed_utc": "2026-12-23T09:11:01Z"
+    },
+    "1531973610": {
+      "folder": "20261223-1531973610",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/eisenstadt-umgebung/ferienhaus-1531973610/",
+      "price_per_m2": 1225.0,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-23T10:09:55Z",
+      "status_changed_utc": "2026-12-23T10:09:55Z"
+    },
+    "2121404446": {
+      "folder": "20261223-2121404446",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/waidhofen-an-der-thaya/solides-eigenheim-mit-platz-fuer-eigene-ideen-2121404446/",
+      "price_per_m2": 611.11,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-23T10:10:03Z",
+      "status_changed_utc": "2026-12-23T10:10:03Z"
     }
   }
 }
