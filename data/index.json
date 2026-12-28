@@ -1030,10 +1030,10 @@
       "folder": "20261025-2089702399",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/sanierungsbeduerftiger-weinkeller-wohnhaus-mit-weingarten-2089702399/",
       "price_per_m2": 786.67,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-10-25T15:00:24Z",
-      "status_changed_utc": "2026-10-25T15:00:24Z"
+      "status_changed_utc": "2026-12-28T12:14:46Z"
     },
     "1735540849": {
       "folder": "20261025-1735540849",
@@ -5012,6 +5012,24 @@
       "checked": false,
       "found_utc": "2026-12-28T10:10:15Z",
       "status_changed_utc": "2026-12-28T10:10:15Z"
+    },
+    "1148679434": {
+      "folder": "20261228-1148679434",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/steiermark/leoben/reihenendhaus-in-traumhafter-berglandschaft-1148679434/",
+      "price_per_m2": 1345.59,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-28T12:14:31Z",
+      "status_changed_utc": "2026-12-28T12:14:31Z"
+    },
+    "1543937618": {
+      "folder": "20261228-1543937618",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/leistbares-eigenheim-gepflegtes-haus-mit-garten-in-goberling-im-burgenland-eur-99-000-1543937618/",
+      "price_per_m2": 1414.29,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-28T12:14:45Z",
+      "status_changed_utc": "2026-12-28T12:14:45Z"
     }
   }
 }
