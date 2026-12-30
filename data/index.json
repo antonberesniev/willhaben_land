@@ -5084,6 +5084,15 @@
       "checked": false,
       "found_utc": "2026-12-30T09:11:21Z",
       "status_changed_utc": "2026-12-30T09:11:21Z"
+    },
+    "1657449916": {
+      "folder": "20261230-1657449916",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/oberwart/liegenschaft-samt-gebaeude-1657449916/",
+      "price_per_m2": 880.95,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-30T13:09:48Z",
+      "status_changed_utc": "2026-12-30T13:09:48Z"
     }
   }
 }
