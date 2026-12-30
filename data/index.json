@@ -4567,10 +4567,10 @@
       "folder": "20261212-890557640",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gaenserndorf/rannersdorf-bei-wilfersdorf-zwei-haeuser-auf-ca-515-m-grund-890557640/",
       "price_per_m2": 431.25,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-12-12T02:24:06Z",
-      "status_changed_utc": "2026-12-12T02:24:06Z"
+      "status_changed_utc": "2026-12-30T09:11:22Z"
     },
     "941420598": {
       "folder": "20261213-941420598",
@@ -5075,6 +5075,15 @@
       "checked": false,
       "found_utc": "2026-12-30T07:11:34Z",
       "status_changed_utc": "2026-12-30T07:11:34Z"
+    },
+    "1496042342": {
+      "folder": "20261230-1496042342",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/gmuend/uriges-holzhaus-mit-viel-charakter-im-idyllischen-litschau-1496042342/",
+      "price_per_m2": 384.62,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-30T09:11:21Z",
+      "status_changed_utc": "2026-12-30T09:11:21Z"
     }
   }
 }
