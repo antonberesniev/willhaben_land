@@ -5111,6 +5111,15 @@
       "checked": false,
       "found_utc": "2026-12-31T12:13:47Z",
       "status_changed_utc": "2026-12-31T12:13:47Z"
+    },
+    "874719828": {
+      "folder": "20261231-874719828",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/niederoesterreich/zwettl/landwirtschaftliches-haus-874719828/",
+      "price_per_m2": 1483.33,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2026-12-31T13:09:38Z",
+      "status_changed_utc": "2026-12-31T13:09:38Z"
     }
   }
 }
