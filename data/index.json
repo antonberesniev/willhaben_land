@@ -3055,10 +3055,10 @@
       "folder": "20261107-1435157446",
       "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/burgenland/eisenstadt-umgebung/kleines-haus-gemuetliche-grosse-terrasse-zum-fairen-preis-1435157446/",
       "price_per_m2": 1083.33,
-      "status": "active",
+      "status": "removed",
       "checked": false,
       "found_utc": "2026-11-07T08:31:03Z",
-      "status_changed_utc": "2026-11-07T08:31:03Z"
+      "status_changed_utc": "2027-01-02T03:12:10Z"
     },
     "1422597690": {
       "folder": "20261107-1422597690",
@@ -5129,6 +5129,15 @@
       "checked": false,
       "found_utc": "2027-01-01T16:32:58Z",
       "status_changed_utc": "2027-01-01T16:32:58Z"
+    },
+    "1917309438": {
+      "folder": "20270102-1917309438",
+      "url": "https://www.willhaben.at/iad/immobilien/d/haus-kaufen/salzburg/salzburg-umgebung/modernisiertes-mehrfamilienhaus-einzelverkauf-auch-moeglich-1917309438/",
+      "price_per_m2": 0.59,
+      "status": "active",
+      "checked": false,
+      "found_utc": "2027-01-02T03:12:09Z",
+      "status_changed_utc": "2027-01-02T03:12:09Z"
     }
   }
 }
